@@ -2,11 +2,13 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of my projects.
+heading: Projects & Software
 nav: true
 nav_order: 3
 horizontal: false
 ---
+
+## Research Projects
 
 <!-- pages/projects.md -->
 <div class="projects">
@@ -30,3 +32,13 @@ horizontal: false
 {% endif %}
 
 </div>
+
+## GitHub Repositories
+{: .mt-4 }
+
+{% include repository/grid.liquid %}
+
+## Software Releases
+{: .mt-4 }
+
+{% include repository/packages.md %}

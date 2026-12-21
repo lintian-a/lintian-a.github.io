@@ -1,0 +1,5 @@
+<div class="repositories repo-grid">
+  {% for repo in site.data.repositories.github_repos %}
+    {% include repository/repo.liquid repository=repo %}
+  {% endfor %}
+</div>
