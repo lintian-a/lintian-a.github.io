@@ -26,7 +26,7 @@ _styles: |
   .opening h3 { font-size: 1.1rem; font-weight: 400; margin: 1rem 0 0.5rem; }
 ---
 
-Here are the current openings in my lab. If you don’t see a position that fits your interests, feel free to [email me](mailto:{{ site.email }}) with a project idea and tell me how it connects to our research.
+[Meet the group]({{ '/people/' | relative_url }}) and explore our current openings below. If you don’t see a position that fits your interests, feel free to [email me](mailto:{{ site.email }}) with a project idea and tell me how it connects to our research.
 
 <details class="opening" id="phd-positions" markdown="1">
 <summary>Two fully funded PhD positions · Fall 2027</summary>
